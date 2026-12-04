@@ -181,6 +181,31 @@ export default function CaseStudyRenderer({ modules }: CaseStudyRendererProps) {
               </FadeIn>
             );
 
+          case "logo-grid":
+            return (
+              <FadeIn key={key}>
+                <section className="section--s">
+                  <div className="container">
+                    <div className={styles.logoGrid}>
+                      {mod.logos.map((logo, idx) => (
+                        <div key={idx} className={`${styles.mediaItem} ${styles.logoItem}`}>
+                          <div className={styles.logoMark}>
+                            <Image
+                              src={logo.src}
+                              alt={logo.alt}
+                              fill
+                              sizes="50vw"
+                              className={styles.logoMarkImage}
+                            />
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </section>
+              </FadeIn>
+            );
+
           case "quote":
             return (
               <FadeIn key={key}>

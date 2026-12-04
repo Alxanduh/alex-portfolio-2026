@@ -16,7 +16,8 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body>
+      {/* suppressHydrationWarning: browser extensions (e.g. Grammarly) inject attributes on <body> */}
+      <body suppressHydrationWarning>
         <Header />
         <main>{children}</main>
         <Footer />

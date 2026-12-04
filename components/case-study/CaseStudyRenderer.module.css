@@ -128,6 +128,31 @@
   gap: var(--space-stack);
 }
 
+/* Module: logo-grid — 1:1 Charcoal boxes (reuses .mediaItem),
+   logo mark centered at 28% of the box */
+.logoGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-stack);
+}
+
+.logoItem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-surface-secondary);
+}
+
+.logoMark {
+  position: relative;
+  width: 28%;
+  height: 28%;
+}
+
+.logoMarkImage {
+  object-fit: contain;
+}
+
 /* Module: quote */
 .quote {
   max-width: var(--layout-content-wide);

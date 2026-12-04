@@ -20,6 +20,7 @@ export type CaseStudyModule =
   | { type: "media-full"; image: string; alt: string; caption?: string }
   | { type: "media-2up"; images: { src: string; alt: string }[] }
   | { type: "media-3up"; images: { src: string; alt: string }[] }
+  | { type: "logo-grid"; logos: { src: string; alt: string }[] }
   | { type: "quote"; text: string; author?: string; role?: string }
   | { type: "section-heading"; label?: string; heading: string };
 

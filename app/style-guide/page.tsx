@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 
 const colors = [
   { name: "Mat Board", variable: "--color-surface-primary", hex: "#141414" },
+  { name: "Charcoal", variable: "--color-surface-secondary", hex: "#222222" },
   { name: "Crayon", variable: "--color-text-primary", hex: "#FFFFF0" },
   { name: "Felt", variable: "--color-text-secondary", hex: "#888888" },
   { name: "Swiss", variable: "--color-accent-primary", hex: "#F24A2E" },

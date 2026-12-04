@@ -43,7 +43,7 @@ studio-schultz/
 │       ├── mcgrath.ts
 │       ├── grow.ts
 │       ├── runnr.ts
-│       ├── atlas.ts
+│       ├── logofolio.ts
 │       ├── nomad.ts
 │       └── apex.ts
 └── public/

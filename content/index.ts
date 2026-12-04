@@ -16,11 +16,11 @@ import { CaseStudy } from "./types";
 import mcgrath from "./case-studies/mcgrath";
 import grow from "./case-studies/grow";
 import runnr from "./case-studies/runnr";
-import atlas from "./case-studies/atlas";
+import logofolio from "./case-studies/logofolio";
 import nomad from "./case-studies/nomad";
 import apex from "./case-studies/apex";
 
-export const caseStudies: CaseStudy[] = [mcgrath, grow, runnr, atlas, nomad, apex];
+export const caseStudies: CaseStudy[] = [mcgrath, grow, runnr, logofolio, nomad, apex];
 
 /** Published (non-draft) projects, sorted by order */
 export const publishedCaseStudies = caseStudies

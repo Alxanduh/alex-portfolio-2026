@@ -25,6 +25,7 @@
 | Name | Variable | Value |
 |------|----------|-------|
 | Mat Board | `--color-surface-primary` | #141414 |
+| Charcoal | `--color-surface-secondary` | #222222 |
 | Crayon | `--color-text-primary` | #FFFFF0 |
 | Felt | `--color-text-secondary` | #888888 |
 | Swiss | `--color-accent-primary` | #F24A2E |
@@ -126,7 +127,7 @@
 | mcgrath | McGrath Architects | VR headset, orange bg |
 | grow | Grow Therapy | Phone mockup, Inner.co |
 | runnr | Black River Barbershop | Astronaut suit |
-| atlas | Logofolio | Laptop, gradient screen |
+| logofolio | Logofolio | Laptop, gradient screen |
 | nomad | Simple Trips | Tablet, akoya |
 | apex | Braintree | Runner, blue/yellow RUN |
 
