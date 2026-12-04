@@ -42,9 +42,11 @@ const typeTokens = [
   { name: "Label L", class: "label-l", spec: "24/30 · DemiBold · 0" },
   { name: "Label M", class: "label-m", spec: "18/24 · DemiBold · 0" },
   { name: "Label S", class: "label-s", spec: "14/20 · DemiBold · 0" },
+  { name: "Label XS", class: "label-xs", spec: "12/16 · Bold · 0" },
   { name: "Body L", class: "body-l", spec: "24/32 · Medium · 0" },
   { name: "Body M", class: "body-m", spec: "18/26 · Medium · 0" },
   { name: "Body S", class: "body-s", spec: "16/24 · Medium · 0" },
+  { name: "Body XS", class: "body-xs", spec: "12/16 · Regular · 0" },
   { name: "Nav Primary", class: "nav-primary", spec: "18/26 · DemiBold · 0" },
 ];
 

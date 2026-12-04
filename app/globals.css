@@ -192,6 +192,11 @@
   --label-s-weight: var(--weight-demibold);
   --label-s-tracking: 0em;
 
+  --label-xs-size: 12px;       /* Smallest size — same at every breakpoint */
+  --label-xs-line: 16px;
+  --label-xs-weight: var(--weight-bold);
+  --label-xs-tracking: 0em;
+
   /* Body */
   --body-l-size: 24px;
   --body-l-line: 32px;
@@ -207,6 +212,11 @@
   --body-s-line: 24px;
   --body-s-weight: var(--weight-medium);
   --body-s-tracking: 0em;
+
+  --body-xs-size: 12px;        /* Smallest size — same at every breakpoint */
+  --body-xs-line: 16px;
+  --body-xs-weight: var(--weight-regular);
+  --body-xs-tracking: 0em;
 
   /* Navigation */
   --nav-primary-size: 18px;
@@ -373,6 +383,13 @@ ul, ol {
   letter-spacing: var(--label-s-tracking);
 }
 
+.label-xs {
+  font-size: var(--label-xs-size);
+  line-height: var(--label-xs-line);
+  font-weight: var(--label-xs-weight);
+  letter-spacing: var(--label-xs-tracking);
+}
+
 /* Body */
 .body-l {
   font-size: var(--body-l-size);
@@ -393,6 +410,13 @@ ul, ol {
   line-height: var(--body-s-line);
   font-weight: var(--body-s-weight);
   letter-spacing: var(--body-s-tracking);
+}
+
+.body-xs {
+  font-size: var(--body-xs-size);
+  line-height: var(--body-xs-line);
+  font-weight: var(--body-xs-weight);
+  letter-spacing: var(--body-xs-tracking);
 }
 
 /* Navigation */

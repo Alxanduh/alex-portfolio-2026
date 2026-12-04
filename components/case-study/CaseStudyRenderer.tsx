@@ -213,20 +213,26 @@ export default function CaseStudyRenderer({ modules }: CaseStudyRendererProps) {
                   <div className="container">
                     <div className={styles.logoGrid}>
                       {mod.logos.map((logo, idx) => (
-                        <div key={idx} className={`${styles.mediaItem} ${styles.logoItem}`}>
+                        <figure key={idx} className={`${styles.mediaItem} ${styles.logoItem}`}>
                           <div
                             className={styles.logoMark}
                             style={getLogoMarkStyle(logo.src)}
                           >
                             <Image
                               src={logo.src}
-                              alt={logo.alt}
+                              alt={`${logo.name} logo`}
                               fill
                               sizes="(max-width: 767px) 100vw, (max-width: 1279px) 50vw, 33vw"
                               className={styles.logoMarkImage}
                             />
                           </div>
-                        </div>
+                          <figcaption className={styles.logoCaption}>
+                            <span className="label-xs">{logo.name}</span>
+                            {logo.detail && (
+                              <span className="body-xs">{logo.detail}</span>
+                            )}
+                          </figcaption>
+                        </figure>
                       ))}
                     </div>
                   </div>

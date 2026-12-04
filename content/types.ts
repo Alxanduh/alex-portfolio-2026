@@ -20,7 +20,12 @@ export type CaseStudyModule =
   | { type: "media-full"; image: string; alt: string; caption?: string }
   | { type: "media-2up"; images: { src: string; alt: string }[] }
   | { type: "media-3up"; images: { src: string; alt: string }[] }
-  | { type: "logo-grid"; logos: { src: string; alt: string }[] }
+  | {
+      type: "logo-grid";
+      /* Caption (lower-left of each box): `name` on top, `detail` below,
+         e.g. detail: "Craft brewery, 2021, CO" */
+      logos: { src: string; name: string; detail?: string }[];
+    }
   | { type: "quote"; text: string; author?: string; role?: string }
   | { type: "section-heading"; label?: string; heading: string };
 

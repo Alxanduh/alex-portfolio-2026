@@ -45,9 +45,11 @@
 | `.label-l` | 24/30 | DemiBold (600) | 0 |
 | `.label-m` | 18/24 | DemiBold | 0 |
 | `.label-s` | 14/20 | DemiBold | 0 |
+| `.label-xs` | 12/16 | Bold (700) | 0 |
 | `.body-l` | 24/32 | Medium | 0 |
 | `.body-m` | 18/26 | Medium | 0 |
 | `.body-s` | 16/24 | Medium | 0 |
+| `.body-xs` | 12/16 | Regular (400) | 0 |
 | `.nav-primary` | 18/26 | DemiBold | 0 |
 
 ### Spacing Scale
@@ -130,6 +132,16 @@
 | logofolio | Logofolio | Laptop, gradient screen |
 | nomad | Simple Trips | Tablet, akoya |
 | apex | Braintree | Runner, blue/yellow RUN |
+
+`heroImage` is optional — omit it for a text-only hero (Logofolio does this).
+
+### Logo grid module (`logo-grid`, used by Logofolio)
+- **Boxes**: 1:1, Charcoal (`--color-surface-secondary`), `--radius-s`
+- **Columns**: 3 desktop / 2 tablet / 1 mobile, gap `--space-stack`
+- **Section spacing**: `.section--s` top and bottom
+- **Mark size**: 28% of the box. Taller-than-wide SVGs are scaled to the same area as a square mark (ratio read from the SVG viewBox at build time)
+- **Caption**: lower-left, inset `--space-tight` — `name` in `.label-xs`, `detail` ("Descriptor, Year, State") in `.body-xs`, both Crayon
+- **Assets**: cream (#FFFFF0) mark on transparent background, with a viewBox, in `/public/images/logofolio/logos/` (lowercase filenames)
 
 ## Homepage Layout Spec
 

@@ -155,6 +155,16 @@
   object-fit: contain;
 }
 
+/* Caption pinned lower-left: name over "Descriptor, Year, State" */
+.logoCaption {
+  position: absolute;
+  left: var(--space-tight);
+  right: var(--space-tight);
+  bottom: var(--space-tight);
+  display: flex;
+  flex-direction: column;
+}
+
 /* Module: quote */
 .quote {
   max-width: var(--layout-content-wide);
@@ -178,9 +188,6 @@
 .sectionHeading {
 }
 
-.sectionHeadingLabel {
-  padding-bottom: var(--space-tight);
-}
 
 
 /* ———— RESPONSIVE LAYOUT ———— */
