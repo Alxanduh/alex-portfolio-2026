@@ -49,25 +49,26 @@ const grow: CaseStudy = {
       type: "metrics",
       items: [
         {
-          label: "Outcome",
-          value: "12 portfolio brands",
+          label: "+9.17%",
+          value: "Increased Bookings",
           description:
-            "A parent identity system flexible enough to house twelve distinct sub-brands while maintaining a cohesive visual language.",
+            "Increase in confirmed bookings following a redesigned landing page experience",
         },
         {
-          label: "Delivered",
-          value: "Design system",
+          label: "+6.9%",
+          value: "Concersion Lift",
           description:
-            "Component library with tokens, patterns, and templates for rapid deployment across all portfolio companies.",
+            "Lift in booking conversion from a redesigned hero and search experience",
         },
         {
-          label: "Impact",
-          value: "Series A closed",
+          label: "+12%",
+          value: "Filters Experience",
           description:
-            "Brand clarity contributed to a successful fundraising round within three months of launch.",
+            "Increase in booking conversion by simplifying care selection within the search experience",
         },
       ],
     },
+    
     {
       type: "media-2up",
       images: [
