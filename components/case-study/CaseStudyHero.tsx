@@ -99,7 +99,11 @@ export default function CaseStudyHero({ project }: CaseStudyHeroProps) {
   return (
     <section className={styles.hero}>
       {/* Sticky text — drifts up + fades as you scroll */}
-      <div className={styles.stickyWrap}>
+      <div
+        className={`${styles.stickyWrap} ${
+          project.heroImage ? "" : styles.stickyWrapTextOnly
+        }`}
+      >
         <div className="container">
           <div ref={textRef} className={styles.textInner}>
             <FadeIn>
@@ -127,24 +131,26 @@ export default function CaseStudyHero({ project }: CaseStudyHeroProps) {
         </div>
       </div>
 
-      {/* Hero image — parallax drift */}
-      <div className={styles.imageSection}>
-        <div className={styles.heroImageWrap}>
-          <img
-            ref={imgRef}
-            src={project.heroImage}
-            alt={project.title}
-            className={styles.heroImage}
-            style={{
-              width: "100%",
-              height: isMobile ? "100%" : "130%",
-              display: "block",
-              objectFit: "cover",
-              willChange: isMobile ? "auto" : "transform",
-            }}
-          />
+      {/* Hero image — parallax drift (omitted for text-only heroes) */}
+      {project.heroImage && (
+        <div className={styles.imageSection}>
+          <div className={styles.heroImageWrap}>
+            <img
+              ref={imgRef}
+              src={project.heroImage}
+              alt={project.title}
+              className={styles.heroImage}
+              style={{
+                width: "100%",
+                height: isMobile ? "100%" : "130%",
+                display: "block",
+                objectFit: "cover",
+                willChange: isMobile ? "auto" : "transform",
+              }}
+            />
+          </div>
         </div>
-      </div>
+      )}
     </section>
   );
 }

@@ -194,7 +194,7 @@ export default function CaseStudyRenderer({ modules }: CaseStudyRendererProps) {
                               src={logo.src}
                               alt={logo.alt}
                               fill
-                              sizes="50vw"
+                              sizes="(max-width: 767px) 100vw, (max-width: 1279px) 50vw, 33vw"
                               className={styles.logoMarkImage}
                             />
                           </div>

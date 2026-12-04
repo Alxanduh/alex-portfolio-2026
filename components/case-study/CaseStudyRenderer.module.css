@@ -132,7 +132,7 @@
    logo mark centered at 28% of the box */
 .logoGrid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr 1fr 1fr;
   gap: var(--space-stack);
 }
 
@@ -185,7 +185,8 @@
 
 /* Tablet */
 @media (max-width: 1279px) {
-  .media3up {
+  .media3up,
+  .logoGrid {
     grid-template-columns: 1fr 1fr;
   }
 }
@@ -201,7 +202,8 @@
     grid-template-columns: 1fr;
   }
 
-  .media3up {
+  .media3up,
+  .logoGrid {
     grid-template-columns: 1fr;
   }
 

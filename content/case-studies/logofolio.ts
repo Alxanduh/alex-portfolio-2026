@@ -17,7 +17,6 @@ const logofolio: CaseStudy = {
   summary:
     "A comprehensive brand identity and packaging system for an industrial manufacturer embracing modern design.",
   coverImage: "/images/logofolio/cover.jpg",
-  heroImage: "/images/logofolio/hero.jpg",
   order: 4,
   featured: true,
   draft: false,

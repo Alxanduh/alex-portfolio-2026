@@ -42,7 +42,7 @@ export interface CaseStudy {
   meta: { label: string; value: string }[];  /* Displayed as label-over-value pairs in hero */
   summary: string;
   coverImage: string;
-  heroImage: string;
+  heroImage?: string;       /* Omit for a text-only hero (e.g. Logofolio) */
   order: number;
   featured: boolean;
   draft: boolean;

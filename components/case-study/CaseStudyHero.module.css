@@ -16,6 +16,11 @@
   padding-bottom: var(--space-section-s);
 }
 
+/* No hero image — the first module's section padding sets the gap */
+.stickyWrapTextOnly {
+  padding-bottom: 0;
+}
+
 .textInner {
   will-change: transform, opacity;
 }
