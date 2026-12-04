@@ -129,7 +129,9 @@
 }
 
 /* Module: logo-grid — 1:1 Charcoal boxes (reuses .mediaItem),
-   logo mark centered at 28% of the box */
+   logo mark centered at 28% of the box. Tall marks get
+   --logo-w / --logo-h from the renderer so their area
+   matches a square mark (wide and square marks stay at 1). */
 .logoGrid {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
@@ -145,8 +147,8 @@
 
 .logoMark {
   position: relative;
-  width: 28%;
-  height: 28%;
+  width: calc(28% * var(--logo-w, 1));
+  height: calc(28% * var(--logo-h, 1));
 }
 
 .logoMarkImage {

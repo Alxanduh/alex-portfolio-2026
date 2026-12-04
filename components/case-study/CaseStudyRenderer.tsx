@@ -1,7 +1,32 @@
+import { readFileSync } from "fs";
+import path from "path";
+import type { CSSProperties } from "react";
 import Image from "next/image";
 import FadeIn from "@/components/motion/FadeIn";
 import type { CaseStudyModule } from "@/content";
 import styles from "./CaseStudyRenderer.module.css";
+
+/** Width ÷ height of an SVG in /public, read from its viewBox at build time (1 if unreadable) */
+function getSvgRatio(src: string): number {
+  try {
+    const svg = readFileSync(path.join(process.cwd(), "public", src), "utf8");
+    const viewBox = svg.match(/viewBox="([^"]+)"/)?.[1];
+    const [, , w, h] = (viewBox ?? "").trim().split(/[\s,]+/).map(Number);
+    return w > 0 && h > 0 ? w / h : 1;
+  } catch {
+    return 1;
+  }
+}
+
+/** Taller-than-wide marks get the same visual area as a square mark */
+function getLogoMarkStyle(src: string): CSSProperties | undefined {
+  const ratio = getSvgRatio(src);
+  if (ratio >= 1) return undefined;
+  return {
+    "--logo-w": Math.sqrt(ratio),
+    "--logo-h": 1 / Math.sqrt(ratio),
+  } as CSSProperties;
+}
 
 interface CaseStudyRendererProps {
   modules: CaseStudyModule[];
@@ -189,7 +214,10 @@ export default function CaseStudyRenderer({ modules }: CaseStudyRendererProps) {
                     <div className={styles.logoGrid}>
                       {mod.logos.map((logo, idx) => (
                         <div key={idx} className={`${styles.mediaItem} ${styles.logoItem}`}>
-                          <div className={styles.logoMark}>
+                          <div
+                            className={styles.logoMark}
+                            style={getLogoMarkStyle(logo.src)}
+                          >
                             <Image
                               src={logo.src}
                               alt={logo.alt}
