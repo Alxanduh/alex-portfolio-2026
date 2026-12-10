@@ -17,7 +17,7 @@ const grow: CaseStudy = {
   summary:
     "A digital-first brand and product design for a venture studio scaling climate-focused startups.",
   coverImage: "/images/grow/image-cover-grow-therapy.jpg",
-  heroImage: "/images/grow/image-hero-grow-therapy.jpg",
+  heroImage: "/images/grow/image-hero-grow-therapy-b.jpg",
   order: 2,
   featured: true,
   draft: false,
@@ -28,7 +28,7 @@ const grow: CaseStudy = {
     {
       type: "intro",
       heading: "Scaling with intention",
-      body: "I developed a new logo mark for Grow Therapy and built a transitional visual system around it — one that could elevate the current brand while remaining flexible for a larger rebrand planned downstream. The system needed to feel ownable in the short term, but modular and restrained enough to scale across future brand, product, and marketplace contexts.\n\nI helped evolve Grow Therapy’s brand during a transitional moment for the company. The work included developing a new logo mark to pair with the existing wordmark, expanding the visual language, shaping art direction, and building modular UI-driven brand components that could scale across the website, marketplace, and product-adjacent experiences — without overcommitting the team to a fully rebuilt identity ahead of a future rebrand.",
+      body: "With a larger rebrand on the horizon, Grow Therapy needed a visual identity that could evolve without starting over. I developed a new logomark to complement the existing wordmark, expanded the visual language, and built a modular system spanning brand, website, and marketplace experiences. \n\n The result was a more cohesive, expressive identity designed to meet the needs of the business today while leaving room for what came next.",
     },
     {
       type: "media-full",
@@ -90,7 +90,7 @@ const grow: CaseStudy = {
     },
     {
       type: "media-full",
-      image: "/images/grow/image-grow-therapy-body-home-layout-test-a.jpg",
+      image: "/images/grow/image-grow-therapy-home-page.jpg",
       alt: "Grow brand system final overview",
     },
     {
