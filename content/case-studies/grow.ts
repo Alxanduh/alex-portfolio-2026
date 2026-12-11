@@ -32,12 +32,17 @@ const grow: CaseStudy = {
     },
     {
       type: "media-full",
+      image: "/images/grow/image-grow-therapy-brand-overview.jpg",
+      alt: "Grow Therapy brand system overview",
+    },
+      {
+      type: "media-full",
       image: "/images/grow/image-grow-therapy-logomark.jpg",
       alt: "Grow Therapy brand system overview",
     },
-    {
+      {
       type: "media-full",
-      image: "/images/grow/image-grow-therapy-brand-overview.jpg",
+      image: "/images/grow/image-grow-therapy-business-cards.jpg",
       alt: "Grow Therapy brand system overview",
     },
     {
