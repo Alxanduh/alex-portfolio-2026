@@ -117,6 +117,11 @@
   background-color: var(--color-surface-primary);
 }
 
+/* media-2up with portrait: true — 3:4 (same ratio as About photos) */
+.mediaItemPortrait {
+  aspect-ratio: 3 / 4;
+}
+
 .mediaItemImage {
   object-fit: cover;
 }
@@ -125,6 +130,26 @@
 .media3up {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
+  gap: var(--space-stack);
+}
+
+/* Module: media-split — 3:4 portrait left, two 4:3 stacked right
+   (reuses .mediaItemPortrait and .mediaFull). 9fr / 8fr makes the
+   portrait's height match the stack, so it stays ~3:4; it stretches
+   to the stack height rather than forcing its own ratio. */
+.mediaSplit {
+  display: grid;
+  grid-template-columns: 9fr 8fr;
+  gap: var(--space-stack);
+}
+
+.mediaSplit > .mediaItemPortrait {
+  aspect-ratio: auto;
+}
+
+.mediaSplitStack {
+  display: flex;
+  flex-direction: column;
   gap: var(--space-stack);
 }
 
@@ -207,8 +232,14 @@
     grid-template-columns: 1fr;
   }
 
-  .media2up {
+  .media2up,
+  .mediaSplit {
     grid-template-columns: 1fr;
+  }
+
+  /* Stacked on mobile, so the portrait sets its own 3:4 again */
+  .mediaSplit > .mediaItemPortrait {
+    aspect-ratio: 3 / 4;
   }
 
   .media3up,

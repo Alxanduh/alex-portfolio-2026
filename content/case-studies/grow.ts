@@ -86,6 +86,52 @@ const grow: CaseStudy = {
       image: "/images/grow/image-grow-ui-a.jpg",
       alt: "Grow Therapy website on multiple devices",
     },
+    // TODO: sample portrait layout — swap cover.jpg for real 3:4 images
+    {
+      type: "media-2up",
+      portrait: true,
+      images: [
+        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
+        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
+      ],
+    },
+    {
+      type: "media-2up",
+      portrait: true,
+      images: [
+        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
+        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
+      ],
+    },
+    {
+      type: "media-2up",
+      portrait: true,
+      images: [
+        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
+        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
+      ],
+    },
+    {
+      type: "media-full",
+      image: "/images/grow/cover.jpg",
+      alt: "Grow detail",
+    },
+    {
+      type: "media-split",
+      portrait: { src: "/images/grow/cover.jpg", alt: "Grow detail" },
+      stack: [
+        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
+        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
+      ],
+    },
+    {
+      type: "media-2up",
+      portrait: true,
+      images: [
+        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
+        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
+      ],
+    },
     {
       type: "media-2up",
       images: [
@@ -101,8 +147,8 @@ const grow: CaseStudy = {
     {
       type: "media-2up",
       images: [
-        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
-        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
+        { src: "/images/grow/image-business-cards-test.jpg", alt: "Grow detail" },
+        { src: "/images/grow/image-business-cards-test.jpg", alt: "Grow detail" },
       ],
     },
     {

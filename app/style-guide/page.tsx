@@ -232,6 +232,33 @@ export default function StyleGuidePage() {
         </div>
       </section>
 
+      {/* ———— Media Ratios ———— */}
+      <section className={styles.guideSection}>
+        <div className="container">
+          <h2 className="title-l">Media Ratios</h2>
+          <div className="stack">
+            <div>
+              <span className="label-m">4:3 Landscape · 2048 × 1536</span>
+              <p className="body-s text-secondary">
+                Case study hero, media-full, media-split stack, project cards
+              </p>
+            </div>
+            <div>
+              <span className="label-m">1:1 Square · 2048 × 2048</span>
+              <p className="body-s text-secondary">
+                media-2up, media-3up, logo-grid
+              </p>
+            </div>
+            <div>
+              <span className="label-m">3:4 Portrait · 1536 × 2048</span>
+              <p className="body-s text-secondary">
+                media-2up with portrait: true, media-split portrait, About photos
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ———— Grid Span Classes ———— */}
       <section className={styles.guideSection}>
         <div className="container">

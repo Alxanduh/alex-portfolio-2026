@@ -18,8 +18,19 @@ export type CaseStudyModule =
   | { type: "text-block"; heading?: string; body: string }
   | { type: "metrics"; items: { label: string; value: string; description?: string }[] }
   | { type: "media-full"; image: string; alt: string; caption?: string }
-  | { type: "media-2up"; images: { src: string; alt: string }[] }
+  | {
+      type: "media-2up";
+      /* true = 3:4 portrait boxes instead of 1:1 squares */
+      portrait?: boolean;
+      images: { src: string; alt: string }[];
+    }
   | { type: "media-3up"; images: { src: string; alt: string }[] }
+  | {
+      type: "media-split";
+      /* 3:4 portrait on the left, two 4:3 images stacked on the right */
+      portrait: { src: string; alt: string };
+      stack: [{ src: string; alt: string }, { src: string; alt: string }];
+    }
   | {
       type: "logo-grid";
       /* Caption (lower-left of each box): `name` on top, `detail` below,

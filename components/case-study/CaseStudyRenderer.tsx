@@ -33,7 +33,7 @@ interface CaseStudyRendererProps {
 }
 
 /** Media module types that always use tight spacing between each other */
-const MEDIA_TYPES = new Set(["media-full", "media-2up", "media-3up"]);
+const MEDIA_TYPES = new Set(["media-full", "media-2up", "media-3up", "media-split"]);
 
 /**
  * Renders typed content modules into visual blocks.
@@ -167,7 +167,10 @@ export default function CaseStudyRenderer({ modules }: CaseStudyRendererProps) {
                   <div className="container">
                     <div className={styles.media2up}>
                       {mod.images.map((img, idx) => (
-                        <div key={idx} className={styles.mediaItem}>
+                        <div
+                          key={idx}
+                          className={`${styles.mediaItem} ${mod.portrait ? styles.mediaItemPortrait : ""}`}
+                        >
                           <Image
                             src={img.src}
                             alt={img.alt}
@@ -200,6 +203,40 @@ export default function CaseStudyRenderer({ modules }: CaseStudyRendererProps) {
                           />
                         </div>
                       ))}
+                    </div>
+                  </div>
+                </section>
+              </FadeIn>
+            );
+
+          case "media-split":
+            return (
+              <FadeIn key={key}>
+                <section className={mediaSectionClass}>
+                  <div className="container">
+                    <div className={styles.mediaSplit}>
+                      <div className={`${styles.mediaItem} ${styles.mediaItemPortrait}`}>
+                        <Image
+                          src={mod.portrait.src}
+                          alt={mod.portrait.alt}
+                          fill
+                          sizes="(max-width: 767px) 100vw, 50vw"
+                          className={styles.mediaItemImage}
+                        />
+                      </div>
+                      <div className={styles.mediaSplitStack}>
+                        {mod.stack.map((img, idx) => (
+                          <div key={idx} className={styles.mediaFull}>
+                            <Image
+                              src={img.src}
+                              alt={img.alt}
+                              fill
+                              sizes="(max-width: 767px) 100vw, 50vw"
+                              className={styles.mediaFullImage}
+                            />
+                          </div>
+                        ))}
+                      </div>
                     </div>
                   </div>
                 </section>
