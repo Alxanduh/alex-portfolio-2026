@@ -30,14 +30,22 @@ const grow: CaseStudy = {
       heading: "Scaling with intention",
       body: "With a larger rebrand on the horizon, Grow Therapy needed a visual identity that could evolve without starting over. I developed a new logomark to complement the existing wordmark, expanded the visual language, and built a modular system spanning brand, website, and marketplace experiences. \n\n The result was a more cohesive, expressive identity designed to meet the needs of the business today while leaving room for what came next.",
     },
-    {
-      type: "media-full",
-      image: "/images/grow/image-grow-therapy-brand-overview.jpg",
-      alt: "Grow Therapy brand system overview",
-    },
       {
       type: "media-full",
-      image: "/images/grow/image-grow-therapy-logomark.jpg",
+      image: "/images/grow/image-logo-overview.jpg",
+      alt: "Grow Therapy brand system overview",
+    },
+     {
+      type: "media-2up",
+      ratio: "3:4",
+      images: [
+        { src: "/images/grow/image-brand-system-quincy.jpg", alt: "Grow detail" },
+        { src: "/images/grow/image-brand-system-aktiv-grotesk.jpg", alt: "Grow detail" },
+      ],
+    },
+        {
+      type: "media-full",
+      image: "/images/grow/image-grow-therapy-palette.jpg",
       alt: "Grow Therapy brand system overview",
     },
       {
@@ -89,26 +97,10 @@ const grow: CaseStudy = {
     // TODO: sample portrait layout — swap cover.jpg for real 3:4 images
     {
       type: "media-2up",
-      portrait: true,
+      ratio: "3:4",
       images: [
-        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
-        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
-      ],
-    },
-    {
-      type: "media-2up",
-      portrait: true,
-      images: [
-        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
-        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
-      ],
-    },
-    {
-      type: "media-2up",
-      portrait: true,
-      images: [
-        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
-        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
+        { src: "/images/grow/image-brand-system-quincy.jpg", alt: "Grow detail" },
+        { src: "/images/grow/image-brand-system-aktiv-grotesk.jpg", alt: "Grow detail" },
       ],
     },
     {
@@ -126,11 +118,26 @@ const grow: CaseStudy = {
     },
     {
       type: "media-2up",
-      portrait: true,
+      ratio: "3:4",
       images: [
         { src: "/images/grow/cover.jpg", alt: "Grow detail" },
         { src: "/images/grow/cover.jpg", alt: "Grow detail" },
       ],
+    },
+    // TODO: sample 4:5 pair + 16:9 full — swap cover.jpg for real images
+    {
+      type: "media-2up",
+      ratio: "4:5",
+      images: [
+        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
+        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
+      ],
+    },
+    {
+      type: "media-full",
+      ratio: "16:9",
+      image: "/images/grow/cover.jpg",
+      alt: "Grow detail",
     },
     {
       type: "media-2up",
@@ -148,7 +155,7 @@ const grow: CaseStudy = {
       type: "media-2up",
       images: [
         { src: "/images/grow/image-business-cards-test.jpg", alt: "Grow detail" },
-        { src: "/images/grow/image-business-cards-test.jpg", alt: "Grow detail" },
+        { src: "/images/grow/image-couch-test.jpg", alt: "Grow detail" },
       ],
     },
     {

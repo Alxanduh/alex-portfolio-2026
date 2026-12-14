@@ -136,9 +136,9 @@
 `heroImage` is optional — omit it for a text-only hero (Logofolio does this).
 
 ### Media ratios (case studies)
-Export sizes: 4:3 → 2048 × 1536 · 1:1 → 2048 × 2048 · 3:4 → 1536 × 2048
-- `media-full` + hero: 4:3
-- `media-2up` / `media-3up`: 1:1 — add `portrait: true` to a `media-2up` for 3:4 portrait boxes
+Export sizes: 16:9 → 2048 × 1152 · 4:3 → 2048 × 1536 · 1:1 → 2048 × 2048 · 3:4 → 1536 × 2048 · 4:5 → 1638 × 2048
+- `media-full` + hero: 4:3 — add `ratio: "16:9"` to a `media-full` for a wide image (4:3 on mobile)
+- `media-2up` / `media-3up`: 1:1 — add `ratio: "3:4"` (tall) or `ratio: "4:5"` (shorter) to a `media-2up` for portrait boxes
 - `media-split`: 3:4 `portrait` left, two 4:3 `stack` images right (columns 9fr / 8fr so heights match); stacks to 1 column on mobile
 
 ### Logo grid module (`logo-grid`, used by Logofolio)

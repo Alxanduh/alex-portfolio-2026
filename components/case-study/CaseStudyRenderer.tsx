@@ -35,6 +35,12 @@ interface CaseStudyRendererProps {
 /** Media module types that always use tight spacing between each other */
 const MEDIA_TYPES = new Set(["media-full", "media-2up", "media-3up", "media-split"]);
 
+/** media-2up ratio → box class (no ratio = 1:1) */
+const PORTRAIT_CLASS = {
+  "3:4": styles.mediaItemPortrait,
+  "4:5": styles.mediaItemPortraitShort,
+};
+
 /**
  * Renders typed content modules into visual blocks.
  *
@@ -141,7 +147,7 @@ export default function CaseStudyRenderer({ modules }: CaseStudyRendererProps) {
               <FadeIn key={key}>
                 <section className={mediaSectionClass}>
                   <div className="container">
-                    <div className={styles.mediaFull}>
+                    <div className={`${styles.mediaFull} ${mod.ratio === "16:9" ? styles.mediaFullWide : ""}`}>
                       <Image
                         src={mod.image}
                         alt={mod.alt}
@@ -169,7 +175,7 @@ export default function CaseStudyRenderer({ modules }: CaseStudyRendererProps) {
                       {mod.images.map((img, idx) => (
                         <div
                           key={idx}
-                          className={`${styles.mediaItem} ${mod.portrait ? styles.mediaItemPortrait : ""}`}
+                          className={`${styles.mediaItem} ${mod.ratio ? PORTRAIT_CLASS[mod.ratio] : ""}`}
                         >
                           <Image
                             src={img.src}

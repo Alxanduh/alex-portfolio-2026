@@ -25,7 +25,10 @@
   z-index: 110;
 }
 
+/* Stacked wordmark: tighter leading than nav-primary (26px)
+   using the label-m line token (24px desktop / 22px mobile) */
 .logoName {
+  line-height: var(--label-m-line);
   transition: opacity var(--duration-base) var(--ease-out);
 }
 

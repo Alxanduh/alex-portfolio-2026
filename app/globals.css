@@ -98,6 +98,7 @@
 
   /* — Colors: Accent — */
   --color-accent-primary: #F24A2E;     /* Swiss */
+  --color-accent-secondary: #1B2B24;   /* Spruce (experiment: home hero + CTA) */
 
   /* — Spacing: Section (between major sections) — */
   --space-section-xl: 256px;

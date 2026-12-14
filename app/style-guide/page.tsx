@@ -16,6 +16,7 @@ const colors = [
   { name: "Crayon", variable: "--color-text-primary", hex: "#FFFFF0" },
   { name: "Felt", variable: "--color-text-secondary", hex: "#888888" },
   { name: "Swiss", variable: "--color-accent-primary", hex: "#F24A2E" },
+  { name: "Spruce", variable: "--color-accent-secondary", hex: "#1B2B24" },
 ];
 
 const spacingTokens = [
@@ -238,6 +239,12 @@ export default function StyleGuidePage() {
           <h2 className="title-l">Media Ratios</h2>
           <div className="stack">
             <div>
+              <span className="label-m">16:9 Wide · 2048 × 1152</span>
+              <p className="body-s text-secondary">
+                media-full with ratio: &quot;16:9&quot; (4:3 on mobile)
+              </p>
+            </div>
+            <div>
               <span className="label-m">4:3 Landscape · 2048 × 1536</span>
               <p className="body-s text-secondary">
                 Case study hero, media-full, media-split stack, project cards
@@ -252,7 +259,13 @@ export default function StyleGuidePage() {
             <div>
               <span className="label-m">3:4 Portrait · 1536 × 2048</span>
               <p className="body-s text-secondary">
-                media-2up with portrait: true, media-split portrait, About photos
+                media-2up with ratio: &quot;3:4&quot;, media-split portrait, About photos
+              </p>
+            </div>
+            <div>
+              <span className="label-m">4:5 Portrait · 1638 × 2048</span>
+              <p className="body-s text-secondary">
+                media-2up with ratio: &quot;4:5&quot; — shorter portrait
               </p>
             </div>
           </div>
