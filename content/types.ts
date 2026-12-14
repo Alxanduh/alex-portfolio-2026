@@ -17,18 +17,11 @@ export type CaseStudyModule =
   | { type: "intro"; heading: string; body: string }
   | { type: "text-block"; heading?: string; body: string }
   | { type: "metrics"; items: { label: string; value: string; description?: string }[] }
-  | {
-      type: "media-full";
-      /* omit for 4:3; "16:9" for a shorter wide image (4:3 on mobile) */
-      ratio?: "16:9";
-      image: string;
-      alt: string;
-      caption?: string;
-    }
+  | { type: "media-full"; image: string; alt: string; caption?: string }
   | {
       type: "media-2up";
-      /* omit for 1:1 squares; "3:4" tall portrait, "4:5" shorter portrait */
-      ratio?: "3:4" | "4:5";
+      /* true = 3:4 portrait boxes instead of 1:1 squares */
+      portrait?: boolean;
       images: { src: string; alt: string }[];
     }
   | { type: "media-3up"; images: { src: string; alt: string }[] }

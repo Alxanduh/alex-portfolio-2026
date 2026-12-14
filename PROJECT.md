@@ -114,7 +114,7 @@
 |-----------|-------|-------------|
 | Header | `components/layout/Header.*` | Fixed nav, z-100, logo mark SVG |
 | Footer | `components/layout/Footer.*` | Columns, marquee, line pattern, peace hand |
-| ProjectCard | `components/work/ProjectCard.*` | Card with 4:3 default or 16:9 wide ratio |
+| ProjectCard | `components/work/ProjectCard.*` | Card, always 4:3 (`wide` = full-width span) |
 | CaseStudyHero | `components/case-study/CaseStudyHero.*` | Hero for case study pages |
 | CaseStudyRenderer | `components/case-study/CaseStudyRenderer.*` | Renders content blocks from TS data |
 | CaseStudyMeta | `components/case-study/CaseStudyMeta.*` | Metadata sidebar |
@@ -136,9 +136,9 @@
 `heroImage` is optional — omit it for a text-only hero (Logofolio does this).
 
 ### Media ratios (case studies)
-Export sizes: 16:9 → 2048 × 1152 · 4:3 → 2048 × 1536 · 1:1 → 2048 × 2048 · 3:4 → 1536 × 2048 · 4:5 → 1638 × 2048
-- `media-full` + hero: 4:3 — add `ratio: "16:9"` to a `media-full` for a wide image (4:3 on mobile)
-- `media-2up` / `media-3up`: 1:1 — add `ratio: "3:4"` (tall) or `ratio: "4:5"` (shorter) to a `media-2up` for portrait boxes
+Export sizes: 4:3 → 2048 × 1536 · 1:1 → 2048 × 2048 · 3:4 → 1536 × 2048
+- `media-full` + hero: 4:3
+- `media-2up` / `media-3up`: 1:1 — add `portrait: true` to a `media-2up` for 3:4 portrait boxes
 - `media-split`: 3:4 `portrait` left, two 4:3 `stack` images right (columns 9fr / 8fr so heights match); stacks to 1 column on mobile
 
 ### Logo grid module (`logo-grid`, used by Logofolio)

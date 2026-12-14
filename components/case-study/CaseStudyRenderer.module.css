@@ -94,11 +94,6 @@
   background-color: var(--color-surface-primary);
 }
 
-/* media-full with ratio: "16:9" — back to 4:3 on mobile (see below) */
-.mediaFullWide {
-  aspect-ratio: 16 / 9;
-}
-
 .mediaFullImage {
   object-fit: cover;
 }
@@ -122,14 +117,9 @@
   background-color: var(--color-surface-primary);
 }
 
-/* media-2up with ratio: "3:4" (same ratio as About photos) */
+/* media-2up with portrait: true — 3:4 (same ratio as About photos) */
 .mediaItemPortrait {
   aspect-ratio: 3 / 4;
-}
-
-/* media-2up with ratio: "4:5" — shorter portrait */
-.mediaItemPortraitShort {
-  aspect-ratio: 4 / 5;
 }
 
 .mediaItemImage {
@@ -261,7 +251,7 @@
     flex-direction: column;
   }
 
-  /* Full-width images: 16:9 → 4:3 on mobile for more presence */
+  /* Full-width images stay 4:3 on mobile */
   .mediaFull {
     aspect-ratio: 4 / 3;
   }

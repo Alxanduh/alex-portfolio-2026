@@ -37,7 +37,7 @@ const grow: CaseStudy = {
     },
      {
       type: "media-2up",
-      ratio: "3:4",
+      portrait: true,
       images: [
         { src: "/images/grow/image-brand-system-quincy.jpg", alt: "Grow detail" },
         { src: "/images/grow/image-brand-system-aktiv-grotesk.jpg", alt: "Grow detail" },
@@ -97,7 +97,7 @@ const grow: CaseStudy = {
     // TODO: sample portrait layout — swap cover.jpg for real 3:4 images
     {
       type: "media-2up",
-      ratio: "3:4",
+      portrait: true,
       images: [
         { src: "/images/grow/image-brand-system-quincy.jpg", alt: "Grow detail" },
         { src: "/images/grow/image-brand-system-aktiv-grotesk.jpg", alt: "Grow detail" },
@@ -118,26 +118,11 @@ const grow: CaseStudy = {
     },
     {
       type: "media-2up",
-      ratio: "3:4",
+      portrait: true,
       images: [
         { src: "/images/grow/cover.jpg", alt: "Grow detail" },
         { src: "/images/grow/cover.jpg", alt: "Grow detail" },
       ],
-    },
-    // TODO: sample 4:5 pair + 16:9 full — swap cover.jpg for real images
-    {
-      type: "media-2up",
-      ratio: "4:5",
-      images: [
-        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
-        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
-      ],
-    },
-    {
-      type: "media-full",
-      ratio: "16:9",
-      image: "/images/grow/cover.jpg",
-      alt: "Grow detail",
     },
     {
       type: "media-2up",
