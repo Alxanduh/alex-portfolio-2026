@@ -48,10 +48,13 @@ const grow: CaseStudy = {
       image: "/images/grow/image-grow-therapy-palette.jpg",
       alt: "Grow Therapy brand system overview",
     },
-      {
-      type: "media-full",
-      image: "/images/grow/image-grow-therapy-business-cards-b.jpg",
-      alt: "Grow Therapy brand system overview",
+       {
+      type: "media-split",
+      portrait: { src: "/images/grow/image-grow-therapy-business-cards-b.jpg", alt: "Grow detail" },
+      stack: [
+        { src: "/images/grow/image-grow-therapy-business-cards-b.jpg", alt: "Grow detail" },
+        { src: "/images/grow/image-grow-therapy-business-cards-b.jpg", alt: "Grow detail" },
+      ],
     },
     {
       type: "section-heading",
@@ -81,55 +84,10 @@ const grow: CaseStudy = {
         },
       ],
     },
-    
-    {
-      type: "media-2up",
-      images: [
-        { src: "/images/grow/cover.jpg", alt: "Grow brand elements" },
-        { src: "/images/grow/cover.jpg", alt: "Grow interface design" },
-      ],
-    },
     {
       type: "media-full",
-      image: "/images/grow/image-grow-ui-a.jpg",
-      alt: "Grow Therapy website on multiple devices",
-    },
-    // TODO: sample portrait layout — swap cover.jpg for real 3:4 images
-    {
-      type: "media-2up",
-      portrait: true,
-      images: [
-        { src: "/images/grow/image-brand-system-quincy.jpg", alt: "Grow detail" },
-        { src: "/images/grow/image-brand-system-aktiv-grotesk.jpg", alt: "Grow detail" },
-      ],
-    },
-    {
-      type: "media-full",
-      image: "/images/grow/cover.jpg",
-      alt: "Grow detail",
-    },
-    {
-      type: "media-split",
-      portrait: { src: "/images/grow/cover.jpg", alt: "Grow detail" },
-      stack: [
-        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
-        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
-      ],
-    },
-    {
-      type: "media-2up",
-      portrait: true,
-      images: [
-        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
-        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
-      ],
-    },
-    {
-      type: "media-2up",
-      images: [
-        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
-        { src: "/images/grow/cover.jpg", alt: "Grow detail" },
-      ],
+      image: "/images/grow/image-laptop-hero-grow-therapy.jpg",
+      alt: "Grow brand system final overview",
     },
     {
       type: "media-full",
