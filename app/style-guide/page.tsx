@@ -16,7 +16,7 @@ const colors = [
   { name: "Crayon", variable: "--color-text-primary", hex: "#FFFFF0" },
   { name: "Felt", variable: "--color-text-secondary", hex: "#888888" },
   { name: "Swiss", variable: "--color-accent-primary", hex: "#F24A2E" },
-  { name: "Spruce", variable: "--color-accent-secondary", hex: "#1B2B24" },
+  { name: "Spruce", variable: "--color-accent-secondary", hex: "#303125" },
 ];
 
 const spacingTokens = [

@@ -84,6 +84,11 @@ const grow: CaseStudy = {
         },
       ],
     },
+       {
+      type: "media-full",
+      image: "/images/grow/image-grow-therapy-brand-overview.jpg",
+      alt: "Grow brand system final overview",
+    },
     {
       type: "media-full",
       image: "/images/grow/image-laptop-hero-grow-therapy.jpg",
@@ -100,11 +105,6 @@ const grow: CaseStudy = {
         { src: "/images/grow/image-business-cards-test.jpg", alt: "Grow detail" },
         { src: "/images/grow/image-couch-test.jpg", alt: "Grow detail" },
       ],
-    },
-    {
-      type: "media-full",
-      image: "/images/grow/image-grow-therapy-brand-overview.jpg",
-      alt: "Grow brand system final overview",
     },
     {
       type: "text-block",
