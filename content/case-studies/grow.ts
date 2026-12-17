@@ -17,7 +17,7 @@ const grow: CaseStudy = {
   summary:
     "A digital-first brand and product design for a venture studio scaling climate-focused startups.",
   coverImage: "/images/grow/image-cover-grow-therapy.jpg",
-  heroImage: "/images/grow/image-hero-grow-therapy-b.jpg",
+  heroImage: "/images/grow/image-grow-therapy-cover-c.jpg",
   order: 2,
   featured: true,
   draft: false,
@@ -32,7 +32,7 @@ const grow: CaseStudy = {
     },
      {
       type: "media-full",
-      image: "/images/grow/image-grow-creative-pov.jpg",
+      image: "/images/grow/image-grow-therapy-pov-test.jpg",
       alt: "Grow Therapy brand POV",
     },
             {
