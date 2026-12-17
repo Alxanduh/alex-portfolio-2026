@@ -17,7 +17,7 @@ const grow: CaseStudy = {
   summary:
     "A digital-first brand and product design for a venture studio scaling climate-focused startups.",
   coverImage: "/images/grow/image-cover-grow-therapy.jpg",
-  heroImage: "/images/grow/image-grow-therapy-cover-c.jpg",
+  heroImage: "/images/grow/image-grow-therapy-hero.jpg",
   order: 2,
   featured: true,
   draft: false,
@@ -32,7 +32,7 @@ const grow: CaseStudy = {
     },
      {
       type: "media-full",
-      image: "/images/grow/image-grow-therapy-pov-test.jpg",
+      image: "/images/grow/image-grow-therapy-brand-pov.jpg",
       alt: "Grow Therapy brand POV",
     },
             {
@@ -40,7 +40,11 @@ const grow: CaseStudy = {
       image: "/images/grow/image-grow-therapy-palette.jpg",
       alt: "Grow Therapy brand system overview",
     },
-
+              {
+      type: "media-full",
+      image: "/images/grow/image-photo-art-direction.jpg",
+      alt: "Grow Therapy brand system overview",
+    },
     {
       type: "section-heading",
       label: "Approach",
@@ -86,9 +90,10 @@ const grow: CaseStudy = {
     },
     {
       type: "media-2up",
+      portrait: true,
       images: [
-        { src: "/images/grow/image-business-cards-test.jpg", alt: "Grow detail" },
-        { src: "/images/grow/image-couch-test.jpg", alt: "Grow detail" },
+        { src: "/images/grow/image-grow-therapy-business-cards.jpg", alt: "Grow detail" },
+        { src: "/images/grow/image-grow-therapy-business-cards.jpg", alt: "Grow detail" },
       ],
     },
     {
