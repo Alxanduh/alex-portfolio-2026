@@ -15,7 +15,7 @@
   left: 0;
   right: 0;
   height: 100vh;
-  background-color: var(--color-accent-secondary); /* experiment — was --color-accent-primary */
+  background-color: var(--color-accent-primary);
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -126,7 +126,7 @@
    Padding matches gutter (32px) all sides per Figma.
    space-between pushes label to top, headline to bottom. */
 .ctaSection {
-  background-color: var(--color-accent-secondary); /* experiment — was --color-accent-primary */
+  background-color: var(--color-accent-primary);
   min-height: 100vh;
   display: flex;
   flex-direction: column;

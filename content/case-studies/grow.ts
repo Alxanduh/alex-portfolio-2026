@@ -30,32 +30,17 @@ const grow: CaseStudy = {
       heading: "Scaling with intention",
       body: "With a larger rebrand on the horizon, Grow Therapy needed a visual identity that could evolve without starting over. I developed a new logomark to complement the existing wordmark, expanded the visual language, and built a modular system spanning brand, website, and marketplace experiences. \n\n The result was a more cohesive, expressive identity designed to meet the needs of the business today while leaving room for what came next.",
     },
-      {
-      type: "media-full",
-      image: "/images/grow/image-logo-overview.jpg",
-      alt: "Grow Therapy brand system overview",
-    },
      {
-      type: "media-2up",
-      portrait: true,
-      images: [
-        { src: "/images/grow/image-brand-system-quincy.jpg", alt: "Grow detail" },
-        { src: "/images/grow/image-brand-system-aktiv-grotesk.jpg", alt: "Grow detail" },
-      ],
+      type: "media-full",
+      image: "/images/grow/image-grow-creative-pov-working-file.jpg",
+      alt: "Grow brand system final overview",
     },
-        {
+            {
       type: "media-full",
       image: "/images/grow/image-grow-therapy-palette.jpg",
-      alt: "Grow Therapy brand system overview",
+      alt: "Grow Therapy brand POV",
     },
-       {
-      type: "media-split",
-      portrait: { src: "/images/grow/image-grow-therapy-business-cards-b.jpg", alt: "Grow detail" },
-      stack: [
-        { src: "/images/grow/image-grow-therapy-business-cards-b.jpg", alt: "Grow detail" },
-        { src: "/images/grow/image-grow-therapy-business-cards-b.jpg", alt: "Grow detail" },
-      ],
-    },
+
     {
       type: "section-heading",
       label: "Approach",
